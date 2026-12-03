@@ -67,4 +67,4 @@ Files required in the same folder: `app.py`, `phishguard_core.py`, `phishguard_m
 Each student must make **real, meaningful contributions under their own GitHub identity** and understand the full project for individual defense. AI assistance should be disclosed in the final technical documentation, and members should accurately report what they personally reviewed, implemented and tested.
 
 ## References
-Prasad, A., & Chandra, S. (2024). *PhiUSIIL Phishing URL (Website)* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5D33T
+Prasad, A., & Chandra, S. (2024). *PhiUSIIL Phishing URL (Website)* [Dataset]. UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/967/phiusiil+phishing+url+dataset
