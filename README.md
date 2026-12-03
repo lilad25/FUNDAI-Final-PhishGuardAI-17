@@ -32,7 +32,7 @@ The notebook uses registrable-domain-grouped train/validation/test splits to red
 **Training:** 35,744 URLs; **validation:** 12,815 URLs; **test:** 11,441 URLs. The model can make mistakes on well-known domains: in a qualitative check, `google.com` was incorrectly flagged. Results are dataset-dependent and should not be generalized to real-world security performance without more representative independent testing.
 
 ## Run in Google Colab
-1. Open `PhishGuard_AI_Final.ipynb` in https://colab.research.google.com/.
+1. Open `PhishGuard_AI_Revised_Colab (1).ipynb` in https://colab.research.google.com/.
 2. Select **Runtime → Restart and run all**. Google Colab needs internet connectivity to download dependencies and the UCI dataset.
 3. Review the train/validation/test results and screenshots.
 4. At the Gradio cell, open the generated **temporary** share link.
@@ -49,7 +49,7 @@ python app.py
 Files required in the same folder: `app.py`, `phishguard_core.py`, `phishguard_model.joblib`, `model_config.json`. Only load model files from trusted sources: Python joblib/pickle deserialization can execute code.
 
 ## Main files
-- `PhishGuard_AI_Final.ipynb` — complete Google Colab training, evaluation and Gradio workflow.
+- `PhishGuard_AI_Revised_Colab (1).ipynb` — complete Google Colab training, evaluation and Gradio workflow.
 - `app.py` / `phishguard_core.py` — reusable local Gradio application and shared feature extraction.
 - `phishguard_model.joblib` / `model_config.json` — trained model and decision threshold.
 - `test_comparison_percent.csv`, `validation_tuning.csv`, `split_summary.csv` — evidence for experiments.
