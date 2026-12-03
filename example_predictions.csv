@@ -1,0 +1,10 @@
+URL,Prediction,Model score,Group membership
+google.com,PHISHING — predicted high risk,63.26% model score | threshold 50.03% (not calibrated),Train
+www.google.com,PHISHING — predicted high risk,63.26% model score | threshold 50.03% (not calibrated),Train
+https://www.google.com,PHISHING — predicted high risk,63.26% model score | threshold 50.03% (not calibrated),Train
+https://www.wikipedia.org,SAFE — predicted lower risk (not verified),6.31% model score | threshold 50.03% (not calibrated),Not in sampled splits
+https://github.com,SAFE — predicted lower risk (not verified),39.07% model score | threshold 50.03% (not calibrated),Not in sampled splits
+https://www.microsoft.com,SAFE — predicted lower risk (not verified),29.79% model score | threshold 50.03% (not calibrated),Not in sampled splits
+https://example.com,SAFE — predicted lower risk (not verified),7.41% model score | threshold 50.03% (not calibrated),Not in sampled splits
+http://192.0.2.10/verify-account,PHISHING — predicted high risk,100.00% model score | threshold 50.03% (not calibrated),Not in sampled splits
+https://example.com@account-check.example,PHISHING — predicted high risk,99.39% model score | threshold 50.03% (not calibrated),Not in sampled splits

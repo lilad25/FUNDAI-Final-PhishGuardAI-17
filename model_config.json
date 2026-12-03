@@ -1,0 +1,28 @@
+{
+  "threshold": 0.5002804267990681,
+  "C": 3.0,
+  "positive_class": "phishing",
+  "feature_columns": [
+    "url_length",
+    "dot_count",
+    "hyphen_count",
+    "at_count",
+    "question_count",
+    "equal_count",
+    "slash_count",
+    "percent_count",
+    "digit_count",
+    "special_char_count",
+    "has_ip_address",
+    "hostname_dot_count",
+    "suspicious_keyword_count",
+    "host_length",
+    "path_length",
+    "has_userinfo",
+    "has_punycode"
+  ],
+  "seed": 42,
+  "sample_rows": 60000,
+  "dataset": "UCI PhiUSIIL 967",
+  "sklearn_version": "1.6.1"
+}
