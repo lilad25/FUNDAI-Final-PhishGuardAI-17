@@ -25,7 +25,14 @@ class URLAuthorityEdgeCaseTests(unittest.TestCase):
     def test_domain_with_underscore_rejected(self):
         with self.assertRaises(ValueError):
             parse_url('https://bad_host.example/a')
-
+            
+    def test_mixed_case_hostname_normalizes(self):
+        normalized, _, _, _ = parse_url(
+            "https://Sub.Example.COM/Path"
+        )
+        self.assertEqual(
+            normalized, "sub.example.com/Path"
+        )
 
 if __name__ == '__main__':
     unittest.main()
