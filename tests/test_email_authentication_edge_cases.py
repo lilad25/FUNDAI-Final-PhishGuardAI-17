@@ -33,7 +33,17 @@ class EmailAuthenticationEdgeCases(unittest.TestCase):
         result, _, flags = analyze_email_header(value)
         self.assertTrue(result.startswith('INCONCLUSIVE'))
         self.assertIn('forged', flags)
-
+        
+    def test_spf_temperror_is_inconclusive(self):
+        header = (
+            "From: user@example.com\n"
+            "Authentication-Results: mx.example; "
+            "spf=temperror; dkim=pass; dmarc=pass"
+        )
+        result, _, _ = analyze_email_header(header)
+        self.assertTrue(
+            result.startswith("INCONCLUSIVE")
+        )
 
 if __name__ == '__main__':
     unittest.main()
